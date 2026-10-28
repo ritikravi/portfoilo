@@ -16,6 +16,10 @@ app.use('/api/blogs', require('./routes/blogs'));
 app.use('/api/contact', require('./routes/contact'));
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/chat', require('./routes/chat'));
+app.use('/api/achievements', require('./routes/achievements'));
+
+// Serve uploaded files
+app.use('/uploads', express.static('uploads'));
 
 app.get('/api/health', (req, res) => res.json({ status: 'ok', timestamp: Date.now() }));
 

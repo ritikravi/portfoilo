@@ -13,6 +13,7 @@ import Footer from './components/Footer';
 import Chatbot from './components/Chatbot';
 import Admin from './pages/Admin';
 import BlogPost from './pages/BlogPost';
+import Achievements from './pages/Achievements';
 
 function Portfolio() {
   return (
@@ -44,6 +45,17 @@ function BlogPostPage() {
   );
 }
 
+function AchievementsPage() {
+  return (
+    <>
+      <Navbar />
+      <Achievements />
+      <Footer />
+      <Chatbot />
+    </>
+  );
+}
+
 export default function App() {
   return (
     <ThemeProvider>
@@ -52,6 +64,7 @@ export default function App() {
           <Route path="/" element={<Portfolio />} />
           <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/admin" element={<Admin />} />
+          <Route path="/achievements" element={<AchievementsPage />} />
         </Routes>
       </BrowserRouter>
       <Toaster position="bottom-right" toastOptions={{
