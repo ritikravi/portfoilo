@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { HiTrophy, HiAcademicCap, HiCalendar, HiDocumentDownload, HiExternalLink, HiCode, HiUsers, HiChartBar } from 'react-icons/hi';
+import { HiStar, HiAcademicCap, HiCalendar, HiDocumentDownload, HiExternalLink, HiCode, HiUsers, HiChartBar } from 'react-icons/hi';
+const HiTrophy = HiStar;
 import axios from 'axios';
 
 export default function Achievements() {
