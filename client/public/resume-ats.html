@@ -86,12 +86,13 @@
 
   .skills-grid {
     display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 4px 10px;
+    grid-template-columns: 130px 1fr;
+    gap: 5px 12px;
     margin-bottom: 10px;
   }
   .skill-label {
     font-weight: bold;
+    white-space: nowrap;
   }
 
   .project-item, .exp-item {
@@ -194,13 +195,79 @@
     <div class="section-title">Skills</div>
     <div class="skills-grid" contenteditable="true">
       <div class="skill-label">Languages:</div>
-      <div>C++, Python, C, JavaScript, SQL, Dart</div>
-      
-      <div class="skill-label">Tools/Platforms:</div>
-      <div>React, Node.js, Express.js, MongoDB, REST APIs, Flask, Flutter, Git, Vercel, Render</div>
-      
-      <div class="skill-label">Soft Skills:</div>
-      <div>Problem-Solving, Team Player, Adaptability, Technical Mentoring</div>
+      <div>Python, C, C++, JavaScript, SQL, Dart</div>
+
+      <div class="skill-label">AI / ML:</div>
+      <div>Scikit-Learn, PyTorch, TensorFlow, Random Forest, Isolation Forest, LLMs, RAG, NumPy, Pandas, Matplotlib, Seaborn</div>
+
+      <div class="skill-label">Deep Learning:</div>
+      <div>CNN, LSTM, FP16 Mixed Precision, CUDA, NVIDIA A100, GPU Profiling</div>
+
+      <div class="skill-label">IoT & Embedded:</div>
+      <div>Nordic nRF5340, Zephyr RTOS, ESP32, RS485/Modbus RTU, MQTT, UART, GPIO, I2S</div>
+
+      <div class="skill-label">Web & Backend:</div>
+      <div>React, Node.js, Express, MongoDB, REST APIs, Socket.IO, Flask</div>
+
+      <div class="skill-label">Tools:</div>
+      <div>Git, GitHub, Power BI, Postman, Vercel, Render, Flutter</div>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <div contenteditable="true">
+
+    <div class="edu-item">
+      <div>
+        <div class="edu-title">Lovely Professional University — B.Tech, Computer Science &amp; Engineering</div>
+        <div class="edu-details">CGPA: 8.04 &nbsp;|&nbsp; Phagwara, Punjab, India</div>
+      </div>
+      <div class="project-date">Aug 2025 – Present</div>
+    </div>
+
+    <div class="edu-item" style="margin-top: 6px;">
+      <div>
+        <div class="edu-title">Senior Secondary (XII, BSEB)</div>
+        <div class="edu-details">Percentage: 74%</div>
+      </div>
+      <div class="project-date">2024</div>
+    </div>
+
+    </div>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Experience</div>
+    <div contenteditable="true">
+
+    <div class="exp-item">
+      <div class="project-header">
+        <div class="project-title">Research Intern — AI/IoT Landslide Early Warning System</div>
+        <div class="project-date">IIT Ropar | 2026</div>
+      </div>
+      <div style="font-style: italic; font-size: 10pt; margin-bottom: 4px;">CoE SEnSRS &amp; TIH-AWaDH, Indian Institute of Technology Ropar</div>
+      <ul class="project-desc">
+        <li>Designed and evaluated a dual-ML pipeline — Random Forest classifier for landslide risk prediction and Isolation Forest for anomaly detection — trained on 825+ timestamped multi-sensor observations (soil moisture, wind speed/direction, rainfall via RS485/Modbus RTU), achieving 85% lead-time accuracy and F1-score of 0.83 for 3-hour-ahead forecasting.</li>
+        <li>Engineered real-time sensor acquisition firmware in C/C++ on Nordic nRF5340 (Zephyr RTOS) with UART/GPIO interrupts; data streamed to Flask + MongoDB backend at 30-second intervals for continuous ML inference.</li>
+        <li>Integrated ISRO/NRSC landslide hazard atlas into a Power BI + MERN dashboard for spatial risk visualization; validated pipeline through on-site field testing at CoE SEnSRS, IIT Ropar.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item">
+      <div class="project-header">
+        <div class="project-title">GPU-Accelerated Deep Learning Research</div>
+        <div class="project-date">LPU NVIDIA Lab | 2026</div>
+      </div>
+      <div style="font-style: italic; font-size: 10pt; margin-bottom: 4px;">NVIDIA A100 80GB · PyTorch · CUDA · FP16 Mixed Precision</div>
+      <ul class="project-desc">
+        <li>Trained CNN and LSTM architectures on NVIDIA A100 (80 GB) for satellite imagery classification and environmental time-series forecasting on a 50,000-sample multi-modal dataset.</li>
+        <li>Applied FP16 mixed-precision training and GPU memory profiling, reducing training time by ~30% versus FP32 baseline while maintaining accuracy within 0.5% on the held-out validation set.</li>
+      </ul>
+    </div>
+
     </div>
   </div>
 
@@ -218,8 +285,7 @@
       </div>
       <ul class="project-desc">
         <li>"Design and Development of an IoT-Based Landslide Early Warning System using ESP32 and Multi-Sensor Integration."</li>
-        <li>Accepted for Oral Presentation following peer review — International Consortium on Landslides.</li>
-        <li>Session 2.3 | Abstract ID: A343</li>
+        <li>Accepted for Oral Presentation following peer review — International Consortium on Landslides. Session 2.3 | Abstract ID: A343.</li>
       </ul>
     </div>
 
@@ -228,162 +294,82 @@
 
   <!-- PROJECTS -->
   <div class="section">
-    <div class="section-title">Projects</div>
+    <div class="section-title">Key Projects</div>
     <div contenteditable="true">
 
     <div class="project-item">
       <div class="project-header">
         <div>
-          <span class="project-title">AI Landslide Monitoring & Early Warning System</span> | 
-          <span class="project-tech">nRF5340, Zephyr RTOS, Python, ML, MERN Stack</span>
+          <span class="project-title">LectureAI — AI-Powered Lecture Understanding System</span> |
+          <span class="project-tech">Groq Whisper, LLaMA 3.3 70B, RAG, Node.js, Socket.IO, ESP32</span>
         </div>
-        <div class="project-date">2026</div>
+        <div class="project-date">Feb 2026</div>
       </div>
       <ul class="project-desc">
-        <li>Developed embedded firmware in C/C++ for Nordic nRF5340 using Zephyr RTOS, integrating RS485 Modbus sensors via UART and GPIO interrupts for real-time environmental monitoring.</li>
-        <li>Leveraged dual ML pipeline: Random Forest for risk prediction and Isolation Forest for anomaly detection on 825+ real sensor observations; forecasting 3 hours ahead with 85% accuracy.</li>
-        <li>Created full MERN dashboard with Power BI real-time streaming, India hazard map using ISRO/NRSC data, and on-site field testing at CoE SEnSRS, IIT Ropar.</li>
+        <li>Designed a RAG-based QA system over lecture transcripts using LLaMA 3.3 70B; retrieval latency under 800 ms on chunked vector index. Won 2nd place at DTU SemiXthon'26.</li>
+        <li>Built end-to-end ASR pipeline: ESP32 INMP441 I2S microphone → Wi-Fi PCM stream → Groq Whisper transcription → auto-generated summaries, flashcards, and quizzes every 5 minutes.</li>
+        <li>GitHub: <a class="cert-link" href="https://github.com/ritikravi/SMART-MIC" target="_blank">github.com/ritikravi/SMART-MIC</a></li>
       </ul>
     </div>
 
     <div class="project-item">
       <div class="project-header">
         <div>
-          <span class="project-title">GPU-Accelerated Landslide Prediction System</span> | 
-          <span class="project-tech">NVIDIA A100, PyTorch, CUDA</span>
-        </div>
-        <div class="project-date">2026</div>
-      </div>
-      <ul class="project-desc">
-        <li>Developed and trained deep-learning models using NVIDIA A100 GPU infrastructure for satellite imagery and environmental time-series data at LPU NVIDIA Lab.</li>
-        <li>Implemented CUDA-accelerated training with PyTorch and evaluated GPU utilization, memory usage, and training performance metrics.</li>
-        <li>Investigated single-GPU vs. multi-GPU training approaches for multimodal landslide forecasting, achieving 30% faster training time.</li>
-      </ul>
-    </div>
-
-    <div class="project-item">
-      <div class="project-header">
-        <div>
-          <span class="project-title">RMNA Street — E-Commerce Platform</span> | 
-          <span class="project-tech">React, Node.js, Express, MongoDB, JWT</span>
-        </div>
-        <div class="project-date">2025</div>
-      </div>
-      <ul class="project-desc">
-        <li>Designed and deployed a production MERN e-commerce platform with JWT authentication, REST APIs, MongoDB database, and Vercel deployment, serving live traffic at rmnastreet.com.</li>
-        <li>Built full product catalog, responsive UI with TailwindCSS, and scalable backend from scratch handling 100+ concurrent users.</li>
-      </ul>
-    </div>
-
-    <div class="project-item">
-      <div class="project-header">
-        <div>
-          <span class="project-title">Invoice Intelligence Engine — OCR + Local LLM</span> | 
-          <span class="project-tech">Python, OCR, Ollama, NLP</span>
-        </div>
-        <div class="project-date">2025</div>
-      </div>
-      <ul class="project-desc">
-        <li>Built end-to-end data extraction pipeline for 500+ tractor invoices using OCR and local Ollama LLM. Parsed unstructured text into standardized JSON with entity extraction (dates, amounts, tables).</li>
-        <li>Cleared competitive initial screening round of Convolve 4.0 hackathon at IIT Guwahati by demonstrating 90% extraction accuracy.</li>
-      </ul>
-    </div>
-
-    <div class="project-item">
-      <div class="project-header">
-        <div>
-          <span class="project-title">NAVIC-TRACK — Automatic Satellite Tracking Ground Station (Metor-2)</span> | 
-          <span class="project-tech">Esp32-S3, Stepper Motors, TLE Data, Orbital Mechanics, NumPy, Pandas, Matplotlib, Seaborn, Deep Learning</span>
+          <span class="project-title">NAVIC-TRACK — Automatic Satellite Tracking Ground Station</span> |
+          <span class="project-tech">ESP32-S3, SGP4/TLE, Stepper Motors, NumPy, Matplotlib</span>
         </div>
         <div class="project-date">Ongoing</div>
       </div>
       <ul class="project-desc">
-        <li>Developing a two-axis satellite tracking ground station with real-time TLE orbital data processing and azimuth/elevation motor control at LPU Centre for Space Research.</li>
-        <li>Implemented 4:1 gear-reduction mechanism for precise antenna positioning supporting LEO, MEO, and GEO satellite tracking.</li>
-        <li>Building automated pass prediction system calculating AOS/LOS, maximum elevation, and trajectory for autonomous tracking sessions.</li>
+        <li>Implementing SGP4 orbital propagation on live TLE data to predict satellite pass windows (AOS/LOS, peak elevation) with azimuth/elevation pointing error under 1° for LEO passes.</li>
+        <li>Driving dual-axis stepper motors via 4:1 gear-reduction on ESP32-S3 for autonomous tracking of LEO, MEO, and GEO satellites.</li>
         <li>GitHub: <a class="cert-link" href="https://github.com/ritikravi/SATELLITE_TRACKER_DTU" target="_blank">github.com/ritikravi/SATELLITE_TRACKER_DTU</a></li>
       </ul>
     </div>
 
-  </div>
-  </div>
-  <div class="section">
-    <div class="section-title">Experience</div>
-    <div contenteditable="true">
-
-    <div class="exp-item">
+    <div class="project-item">
       <div class="project-header">
-        <div class="project-title">Research Intern — AI-Based Landslide Monitoring & Early Warning System</div>
-        <div class="project-date">IIT Ropar | 2026</div>
+        <div>
+          <span class="project-title">Invoice Intelligence Engine — OCR + Local LLM</span> |
+          <span class="project-tech">Python, Tesseract OCR, Ollama, NLP</span>
+        </div>
+        <div class="project-date">2025</div>
       </div>
-      <div style="font-style: italic; font-size: 10pt; margin-bottom: 3px;">CoE SEnSRS & TIH-AWaDH, Indian Institute of Technology Ropar</div>
       <ul class="project-desc">
-        <li>Developed embedded IoT system with Nordic nRF5340 and Zephyr RTOS for real-time environmental monitoring in landslide-prone areas.</li>
-        <li>Implemented dual ML pipeline achieving 85% prediction accuracy for landslide risk assessment 3 hours in advance.</li>
-        <li>Built full-stack MERN dashboard with Power BI integration for real-time data visualization and hazard mapping.</li>
+        <li>Built end-to-end document extraction pipeline for 500+ tractor invoices using OCR and local Ollama LLM; parsed unstructured text into structured JSON with 90% entity extraction accuracy.</li>
+        <li>Cleared competitive screening round of Convolve 4.0 (IIT Guwahati) with this pipeline.</li>
       </ul>
     </div>
 
-  </div>
-  </div>
-
-  <!-- CERTIFICATES -->
-  <div class="section">
-    <div class="section-title">Certificates</div>
-    <div contenteditable="true">
-    
-    <div class="cert-item">
-      <div>
-        <span class="cert-title">Google Student Ambassador 2026 (Gemini Program)</span> | 
-        <span class="cert-link">Google AI & Developer Ecosystem</span>
-      </div>
-      <div class="project-date">2026</div>
     </div>
+  </div>
+
+  <!-- ACHIEVEMENTS -->
+  <div class="section">
+    <div class="section-title">Achievements &amp; Recognition</div>
+    <div contenteditable="true">
 
     <div class="cert-item">
-      <div>
-        <span class="cert-title">2nd Place — SemiXthon'26</span> | 
-        <span>DTU (AI + IoT Smart Classroom System)</span>
-      </div>
+      <div><span class="cert-title">2nd Place — SemiXthon'26</span> | DTU · AI + IoT Smart Classroom System</div>
       <div class="project-date">Feb 2026</div>
     </div>
 
     <div class="cert-item">
-      <div>
-        <span class="cert-title">IIT Guwahati Hackathon</span> | 
-        <span>Convolve 4.0 (OCR + LLM Pipeline)</span>
-      </div>
+      <div><span class="cert-title">Google Student Ambassador 2026 (Gemini Program)</span> | Google AI &amp; Developer Ecosystem</div>
+      <div class="project-date">2026</div>
+    </div>
+
+    <div class="cert-item">
+      <div><span class="cert-title">IIT Guwahati Hackathon — Convolve 4.0</span> | OCR + LLM Pipeline · Screening Round Cleared</div>
       <div class="project-date">2025</div>
     </div>
 
-  </div>
-  </div>
-
-  <!-- EDUCATION -->
-  <div class="section">
-    <div class="section-title">Education</div>
-    <div contenteditable="true">
-
-    <div class="edu-item">
-      <div>
-        <div class="edu-title">Lovely Professional University</div>
-        <div class="edu-details">Bachelor of Technology, Computer Science and Engineering; CGPA: 8.02</div>
-      </div>
-      <div>
-        <div>Phagwara, Punjab</div>
-        <div class="project-date">Aug' 2025 – Present</div>
-      </div>
+    <div class="cert-item">
+      <div><span class="cert-title">LPU Achievers Meet</span> | Recognized by Vice Chancellor for technical contributions</div>
+      <div class="project-date">2026</div>
     </div>
 
-    <div class="edu-item" style="margin-top: 8px;">
-      <div>
-        <div class="edu-title">Matriculation (CBSE)</div>
-        <div class="edu-details">Percentage: 88%</div>
-      </div>
-      <div class="project-date">2023</div>
     </div>
-
-  </div>
   </div>
 
 </div>
@@ -391,12 +377,12 @@
 <script>
 // Save to localStorage on every keystroke
 document.addEventListener('input', () => {
-  localStorage.setItem('resume_ats_v1', document.querySelector('.page').innerHTML);
+  localStorage.setItem('resume_ats_v2', document.querySelector('.page').innerHTML);
 });
 
 // Load saved content on page load
 window.addEventListener('DOMContentLoaded', () => {
-  const saved = localStorage.getItem('resume_ats_v1');
+  const saved = localStorage.getItem('resume_ats_v2');
   if (saved) {
     document.querySelector('.page').innerHTML = saved;
   }
@@ -405,7 +391,7 @@ window.addEventListener('DOMContentLoaded', () => {
 // Reset to default
 function resetPage() {
   if (confirm('Reset all edits back to default?')) {
-    localStorage.removeItem('resume_ats_v1');
+    localStorage.removeItem('resume_ats_v2');
     location.reload();
   }
 }
