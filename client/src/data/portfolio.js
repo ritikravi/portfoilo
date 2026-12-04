@@ -112,6 +112,22 @@ export const projects = [
     image: null,
   },
   {
+    id: 10,
+    title: 'NAVIC-TRACK',
+    tagline: 'Automatic Satellite Tracking Ground Station (Metor-2)',
+    category: 'IoT',
+    tags: ['Esp32-S3', 'Stepper Motors', 'Azimuth/Elevation Control', 'TLE Data', 'Orbital Mechanics'],
+    description: 'An automatic two-axis satellite tracking ground station with real-time TLE orbital data processing and azimuth/elevation motor control. Developed at LPU Centre for Space Research.',
+    problem: 'Ground station antennas need to continuously track fast-moving satellites across the sky. Manual pointing is impractical — especially for LEO satellites with pass windows under 10 minutes.',
+    solution: 'Esp32-S3 firmware reads live TLE data, runs orbital mechanics (AOS/LOS, azimuth/elevation prediction), and drives stepper motors via a 4:1 gear-reduction mechanism for precise two-axis antenna positioning.',
+    impact: 'Supports LEO, MEO, and GEO satellite tracking. Automated pass prediction calculates AOS/LOS, maximum elevation, and full trajectory for autonomous tracking sessions without manual intervention.',
+    techStack: ['Esp32-S3', 'Stepper Motors', 'TLE Data', 'Orbital Mechanics', 'Azimuth/Elevation Control', 'C/C++', 'NumPy', 'Pandas', 'Matplotlib', 'Seaborn', 'Deep Learning'],
+    github: 'https://github.com/ritikravi/SATELLITE_TRACKER_DTU',
+    demo: null,
+    featured: true,
+    image: null,
+  },
+  {
     id: 8,
     title: 'LMS System',
     tagline: 'Full-Stack Library Management Inspired by LPU Central Library',
@@ -133,7 +149,7 @@ export const skills = {
   'AI & Machine Learning': {
     icon: '🤖',
     color: 'from-violet-500 to-purple-600',
-    items: ['Groq API', 'LLaMA 3.3 70B', 'Groq Whisper', 'OpenAI API', 'NLP', 'Agentic AI', 'Prompt Engineering', 'RAG Systems'],
+    items: ['Groq API', 'LLaMA 3.3 70B', 'Groq Whisper', 'OpenAI API', 'NLP', 'Agentic AI', 'Prompt Engineering', 'RAG Systems', 'NumPy', 'Pandas', 'Matplotlib', 'Seaborn', 'Deep Learning'],
   },
   'Full Stack (MERN)': {
     icon: '⚡',
